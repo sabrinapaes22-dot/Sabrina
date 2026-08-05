@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sabrina Paes | Senior Social Media & Content Performance Manager</title>
+<style>
+  :root{
+    --navy:#0e2338;
+    --navy-light:#16324f;
+    --gold:#c79a45;
+    --bg:#f7f7f5;
+    --text:#26313d;
+    --muted:#66707a;
+    --card:#ffffff;
+  }
+  *{box-sizing:border-box;margin:0;padding:0;}
+  body{
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    background:var(--bg);
+    color:var(--text);
+    line-height:1.6;
+  }
+  a{color:var(--gold);text-decoration:none;}
+  .container{max-width:1100px;margin:0 auto;padding:0 24px;}
+
+  header.hero{
+    background:linear-gradient(135deg,var(--navy) 0%,var(--navy-light) 100%);
+    color:#fff;
+    padding:90px 24px 70px;
+    text-align:center;
+  }
+  header.hero h1{font-size:2.6rem;font-weight:700;letter-spacing:.5px;}
+  header.hero p.title{font-size:1.2rem;color:var(--gold);margin-top:8px;font-weight:600;}
+  header.hero p.loc{margin-top:14px;color:#c9d2db;font-size:.95rem;}
+  header.hero .contact-line{margin-top:22px;font-size:.95rem;color:#e7ebef;}
+  header.hero .contact-line a{color:#fff;text-decoration:underline;}
+
+  nav{
+    background:var(--navy);
+    position:sticky;top:0;z-index:10;
+  }
+  nav ul{
+    list-style:none;display:flex;justify-content:center;gap:32px;
+    padding:14px 0;flex-wrap:wrap;
+  }
+  nav a{color:#dfe4e9;font-size:.9rem;font-weight:600;letter-spacing:.3px;text-transform:uppercase;}
+  nav a:hover{color:var(--gold);}
+
+  section{padding:70px 24px;}
+  section h2{
+    font-size:1.8rem;color:var(--navy);margin-bottom:8px;text-align:center;
+  }
+  section .kicker{
+    text-align:center;color:var(--gold);font-weight:700;text-transform:uppercase;
+    font-size:.8rem;letter-spacing:1.5px;margin-bottom:10px;
+  }
+  section .lead{
+    max-width:720px;margin:0 auto 40px;text-align:center;color:var(--muted);
+  }
+
+  #about{background:#fff;}
+  #about .summary{max-width:820px;margin:0 auto;font-size:1.05rem;color:var(--text);}
+
+  .skills-grid{
+    display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));
+    gap:24px;max-width:1000px;margin:0 auto;
+  }
+  .skill-card{
+    background:var(--card);border-left:4px solid var(--gold);
+    padding:22px;border-radius:6px;box-shadow:0 2px 10px rgba(14,35,56,.06);
+  }
+  .skill-card h3{font-size:1rem;color:var(--navy);margin-bottom:8px;}
+  .skill-card p{font-size:.9rem;color:var(--muted);}
+
+  #experience{background:#fff;}
+  .timeline{max-width:820px;margin:0 auto;border-left:2px solid #e2e6ea;padding-left:28px;}
+  .job{margin-bottom:38px;position:relative;}
+  .job::before{
+    content:"";position:absolute;left:-34px;top:4px;width:12px;height:12px;
+    border-radius:50%;background:var(--gold);
+  }
+  .job h3{font-size:1.1rem;color:var(--navy);}
+  .job .meta{font-size:.85rem;color:var(--muted);margin-bottom:8px;font-weight:600;}
+  .job ul{padding-left:20px;color:var(--text);font-size:.95rem;}
+  .job li{margin-bottom:4px;}
+
+  #education{background:var(--bg);}
+  .edu-grid{max-width:800px;margin:0 auto;display:grid;gap:12px;}
+  .edu-item{
+    background:var(--card);padding:16px 20px;border-radius:6px;
+    display:flex;justify-content:space-between;flex-wrap:wrap;gap:6px;
+    box-shadow:0 2px 8px rgba(14,35,56,.05);font-size:.92rem;
+  }
+  .edu-item span.school{color:var(--muted);}
+
+  #portfolio{background:#fff;}
+  .client-block{max-width:980px;margin:0 auto 70px;}
+  .client-header{
+    display:flex;justify-content:space-between;align-items:baseline;
+    flex-wrap:wrap;border-bottom:2px solid var(--navy);padding-bottom:10px;margin-bottom:18px;
+  }
+  .client-header h3{color:var(--navy);font-size:1.3rem;}
+  .client-header .stats{font-size:.85rem;color:var(--gold);font-weight:700;}
+  .client-header .stats a{color:var(--gold);}
+  .client-desc{color:var(--muted);font-size:.92rem;margin-bottom:22px;max-width:700px;}
+  .posts-grid{
+    display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+    gap:28px;
+  }
+  .post-card{background:var(--bg);border-radius:8px;padding:16px;}
+  .post-card .case-label{
+    font-size:.8rem;font-weight:700;color:var(--navy);text-transform:uppercase;
+    letter-spacing:.5px;margin-bottom:8px;
+  }
+  .post-card .case-text{font-size:.88rem;color:var(--text);margin-bottom:14px;}
+  .ig-embed-wrap{display:flex;justify-content:center;}
+
+  footer#contact{
+    background:var(--navy);color:#fff;text-align:center;padding:60px 24px;
+  }
+  footer#contact h2{color:#fff;}
+  footer#contact .lead{color:#c9d2db;}
+  footer#contact .contact-links{margin-top:18px;font-size:1rem;}
+  footer#contact .contact-links a{color:var(--gold);margin:0 10px;}
+  footer#contact .copy{margin-top:40px;font-size:.8rem;color:#8996a3;}
+
+  @media(max-width:600px){
+    header.hero h1{font-size:1.9rem;}
+    section{padding:50px 18px;}
+  }
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <h1>Sabrina Paes</h1>
+  <p class="title">Senior Social Media &amp; Content Performance Manager</p>
+  <p class="loc">São Paulo, Brazil — Open to relocation &amp; remote contractor frameworks</p>
+  <p class="contact-line">
+    <a href="mailto:sabrinapaes22@gmail.com">sabrinapaes22@gmail.com</a> &nbsp;|&nbsp;
+    <a href="#" target="_blank">LinkedIn</a>
+  </p>
+</header>
+
+<nav>
+  <ul>
+    <li><a href="#about">About</a></li>
+    <li><a href="#skills">Core Competencies</a></li>
+    <li><a href="#portfolio">Portfolio</a></li>
+    <li><a href="#experience">Experience</a></li>
+    <li><a href="#education">Education</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+</nav>
+
+<section id="about">
+  <p class="kicker">About</p>
+  <h2>Professional Summary</h2>
+  <p class="summary">
+    Results-driven Social Media Manager with over a decade of expertise leading high-impact content strategies,
+    real-time activation, and performance-backed campaigns within elite global agencies like Publicis. Proven
+    track record of architecting comprehensive organic and paid media strategies for major consumer brands,
+    healthcare leaders, and massive entertainment properties. Backed by an extensive educational foundation from
+    top-tier international institutions including Harvard and the University of Virginia, specializing in
+    converting consumer behavior insights into measurable digital growth, community retention, and enhanced ROI.
+  </p>
+</section>
+
+<section id="skills">
+  <p class="kicker">What I Do</p>
+  <h2>Core Competencies</h2>
+  <div class="skills-grid">
+    <div class="skill-card">
+      <h3>Social Media &amp; Content Strategy</h3>
+      <p>End-to-end content planning, editorial calendars, brand voice architecture, copywriting.</p>
+    </div>
+    <div class="skill-card">
+      <h3>Paid Media &amp; Campaign Management</h3>
+      <p>Meta Ads, Google Ads, campaign optimization, audience segmentation.</p>
+    </div>
+    <div class="skill-card">
+      <h3>Data, SEO &amp; Analytics</h3>
+      <p>Google Analytics, Google Data Studio, SEO fundamentals, social listening &amp; analytics.</p>
+    </div>
+    <div class="skill-card">
+      <h3>Platforms &amp; Tech Stack</h3>
+      <p>Instagram, TikTok, YouTube, Trello, Kanban, Canva, CapCut, Figma, MailChimp, Mlabs.</p>
+    </div>
+  </div>
+</section>
+
+<section id="portfolio" style="background:var(--bg);">
+  <p class="kicker">Selected Work</p>
+  <h2>Client Portfolio</h2>
+  <p class="lead">Live examples of organic content strategy, copywriting, and brand storytelling created for clients across food &amp; beverage, hospitality, real estate, health &amp; beauty, and personal-brand sectors.</p>
+
+  <div class="client-block">
+    <div class="client-header">
+      <h3>Sweet Brigadeiro</h3>
+      <span class="stats">278 followers · <a href="https://www.instagram.com/sweet.brigadeiro.usa/" target="_blank">@sweet.brigadeiro.usa</a></span>
+    </div>
+    <p class="client-desc">Gourmet Brazilian sweets brand based in New Jersey. Led brand storytelling and community-building content to grow an emotional connection with a niche expat and gourmet-foodie audience.</p>
+    <div class="posts-grid">
+      <div class="post-card">
+        <div class="case-label">Founder Storytelling</div>
+        <div class="case-text">Introduced the founder's personal journey and Brazilian heritage to build an authentic emotional connection with the audience.</div>
+        <div class="ig-embed-wrap"><blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/p/DU1jfoyjlxH/" data-instgrm-version="14" style="width:100%;"></blockquote></div>
+      </div>
+      <div class="post-card">
+        <div class="case-label">Social Proof Carousel</div>
+        <div class="case-text">Curated real customer feedback into a swipeable carousel to reinforce trust and social proof.</div>
+        <div class="ig-embed-wrap"><blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/p/DWUzhTgjZEg/" data-instgrm-version="14" style="width:100%;"></blockquote></div>
+      </div>
+      <div class="post-card">
+        <div class="case-label">Nostalgia-Driven Reel</div>
+        <div class="case-text">Connected the product to childhood memories and cultural identity to resonate with the Brazilian expat community.</div>
+        <div class="ig-embed-wrap"><blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/p/DUWnqW5Dpxc/" data-instgrm-version="14" style="width:100%;"></blockquote></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="client-block">
+    <div class="client-header">
+      <h3>Earls Kitchen + Bar</h3>
+      <span class="stats">143K followers · <a href="https://www.instagram.com/earlsrestaurant/" target="_blank">@earlsrestaurant</a></span>
+    </div>
+    <p class="client-desc">Casually-sophisticated North American restaurant chain. Supported always-on lifestyle content spanning promotions, brunch culture, and signature menu items across multiple locations.</p>
+    <div class="posts-grid">
+      <div class="post-card">
+        <div class="case-label">Recurring Promotion Reel</div>
+        <div class="case-text">Promoted a recurring daily happy-hour offer with light, on-brand humor to drive foot traffic.</div>
+        <div class="ig-embed-wrap"><blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/p/Da5mCzfypoN/" data-instgrm-version="14" style="width:100%;"></blockquote></div>
+      </div>
+      <div class="post-card">
+        <div class="case-label">Lifestyle Mood Board</div>
+        <div class="case-text">Built a weekend brunch mood board to sell the social dining experience, not just the menu.</div>
+        <div class="ig-embed-wrap"><blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/p/DaalrK1S7tz/" data-instgrm-version="14" style="width:100%;"></blockquote></div>
+      </div>
+      <div class="post-card">
+        <div class="case-label">Signature Dish Spotlight</div>
+        <div class="case-text">Spotlighted a signature menu item with playful copy to drive engagement and in-restaurant visits.</div>
+        <div class="ig-embed-wrap"><blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/p/DbGk5_elBdQ/" data-instgrm-version="14" style="width:100%;"></blockquote></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="client-block">
+    <div class="client-header">
+      <h3>Rustic Mountain Home</h3>
+      <span class="stats">88.4K followers · <a href="https://www.instagram.com/rusticmountainhome/" target="_blank">@rusticmountainhome</a></span>
+    </div>
+    <p class="client-desc">Luxury cabin &amp; mountain home rental brand. Produced destination-driven content pairing property listings with the surrounding travel experience to drive booking inquiries.</p>
+    <div class="posts-grid">
+      <div class="post-card">
+        <div class="case-label">Destination Partnership Reel</div>
+        <div class="case-text">Positioned a rental property as the ideal basecamp for a national park adventure, in partnership with a destination account.</div>
+        <div class="ig-embed-wrap"><blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/reel/DadInuoJoF3/" data-instgrm-version="14" style="width:100%;"></blockquote></div>
+      </div>
+      <div class="post-card">
+        <div class="case-label">Lead-Gen Listing Post</div>
+        <div class="case-text">Used immersive storytelling plus a comment-to-unlock mechanic on a historic cabin listing to generate booking leads.</div>
+        <div class="ig-embed-wrap"><blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/p/DZaYwXOG6hp/" data-instgrm-version="14" style="width:100%;"></blockquote></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="client-block">
+    <div class="client-header">
+      <h3>Engel &amp; Völkers (Global)</h3>
+      <span class="stats">77K followers · <a href="https://www.instagram.com/engelvoelkers.global/" target="_blank">@engelvoelkers.global</a></span>
+    </div>
+    <p class="client-desc">International luxury real estate consultancy. Contributed editorial-style content bridging real estate with lifestyle, design, and culture for a premium global audience.</p>
+    <div class="posts-grid">
+      <div class="post-card">
+        <div class="case-label">Editorial Brand Content</div>
+        <div class="case-text">Promoted the brand's global lifestyle magazine, blending real estate authority with culture and design storytelling.</div>
+        <div class="ig-embed-wrap"><blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/p/DZMYEC9jLQU/" data-instgrm-version="14" style="width:100%;"></blockquote></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="client-block">
+    <div class="client-header">
+      <h3>Engel &amp; Völkers San Miguel</h3>
+      <span class="stats">3,595 followers · <a href="https://www.instagram.com/engelvolkerssanmiguel/" target="_blank">@engelvolkerssanmiguel</a></span>
+    </div>
+    <p class="client-desc">Luxury real estate franchise in San Miguel de Allende, Mexico. Created high-end property content targeting international buyers.</p>
+    <div class="posts-grid">
+      <div class="post-card">
+        <div class="case-label">Luxury Listing Reel</div>
+        <div class="case-text">Showcased a multimillion-dollar estate through detailed, lifestyle-driven copy aimed at discerning international buyers.</div>
+        <div class="ig-embed-wrap"><blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/p/Dblakp9xnPf/" data-instgrm-version="14" style="width:100%;"></blockquote></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="client-block">
+    <div class="client-header">
+      <h3>Sisu Clinic USA</h3>
+      <span class="stats">22.4K followers · <a href="https://www.instagram.com/sisuclinicusa/" target="_blank">@sisuclinicusa</a></span>
+    </div>
+    <p class="client-desc">Multi-location aesthetic medicine clinic (Botox, Filler, Sculptra). Developed patient-focused and educational content that builds trust while staying compliant with the sensitivities of the medical aesthetics space.</p>
+    <div class="posts-grid">
+      <div class="post-card">
+        <div class="case-label">Patient Spotlight</div>
+        <div class="case-text">Highlighted a real patient result for a skin-quality treatment to build credibility around a specific injector.</div>
+        <div class="ig-embed-wrap"><blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/p/DbYk51ws424/" data-instgrm-version="14" style="width:100%;"></blockquote></div>
+      </div>
+      <div class="post-card">
+        <div class="case-label">Trend-Reactive Post</div>
+        <div class="case-text">Tied a trending pop-culture beauty topic to the clinic's philosophy, positioning the injector as a subtle-results expert.</div>
+        <div class="ig-embed-wrap"><blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/p/Da_A0ydIpw8/" data-instgrm-version="14" style="width:100%;"></blockquote></div>
+      </div>
+      <div class="post-card">
+        <div class="case-label">Educational Content Hub Driver</div>
+        <div class="case-text">Addressed a common industry misconception to drive traffic from social into the clinic's long-form blog content.</div>
+        <div class="ig-embed-wrap"><blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/p/DbjUSwyjPw_/" data-instgrm-version="14" style="width:100%;"></blockquote></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="client-block">
+    <div class="client-header">
+      <h3>Jessica Moorhouse</h3>
+      <span class="stats">21.9K followers · <a href="https://www.instagram.com/jessicaimoorhouse/" target="_blank">@jessicaimoorhouse</a></span>
+    </div>
+    <p class="client-desc">Canadian personal-finance author and public figure. Supported personal-brand content that blends community engagement with authentic recommendations.</p>
+    <div class="posts-grid">
+      <div class="post-card">
+        <div class="case-label">Peer Recommendation Post</div>
+        <div class="case-text">Supported a fellow author's book launch through a genuine, community-driven recommendation post.</div>
+        <div class="ig-embed-wrap"><blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/p/DZp-PpPET82/" data-instgrm-version="14" style="width:100%;"></blockquote></div>
+      </div>
+    </div>
+  </div>
+
+</section>
+
+<section id="experience">
+  <p class="kicker">Career History</p>
+  <h2>Professional Experience</h2>
+  <div class="timeline">
+    <div class="job">
+      <h3>Senior Social Media Manager</h3>
+      <div class="meta">Performa Web — São Paulo, Brazil | 2023 – Present</div>
+      <ul>
+        <li>Direct comprehensive online and offline social media strategies for premier corporate and entertainment accounts, including John Deere, Hot Beach, and Beto Carrero World.</li>
+        <li>Architect multi-channel organic and paid media campaign frameworks aligned to growth KPIs.</li>
+        <li>Use advanced data pipelines (Google Analytics &amp; Data Studio) to audit performance and optimize audience acquisition.</li>
+      </ul>
+    </div>
+    <div class="job">
+      <h3>Social Media Manager &amp; Brand Strategist</h3>
+      <div class="meta">Publicis Brasil — São Paulo, Brazil | 2022 – 2023</div>
+      <ul>
+        <li>Spearheaded real-time social strategy and community management for Braskem's sponsorship of Big Brother Brasil 2023 (BBB23).</li>
+        <li>Designed scalable organic and paid campaigns under high-pressure live TV cycles.</li>
+        <li>Monitored cultural trends to deploy agile, high-converting content formats during prime time.</li>
+      </ul>
+    </div>
+    <div class="job">
+      <h3>Social Media &amp; Content Manager</h3>
+      <div class="meta">Jotacom Agency — São Paulo, Brazil | 2019 – 2022</div>
+      <ul>
+        <li>Led content production and narrative strategy for Hospital Israelita Albert Einstein, establishing clinical authority and empathetic patient communication.</li>
+        <li>Blended structured organic editorial lines with targeted paid media deployment.</li>
+        <li>Ensured strict regulatory and ethical compliance across all health-related content.</li>
+      </ul>
+    </div>
+    <div class="job">
+      <h3>Social Media Performance Specialist</h3>
+      <div class="meta">Kipiai — São Paulo, Brazil | 2019 – 2021</div>
+      <ul>
+        <li>Operated and analyzed paid campaigns across Meta, Google Ads, and Bing for retail and enterprise clients including Artwalk, Graphisoft, and Petz.</li>
+        <li>Managed client relationships, translating campaign analytics into clear business insights.</li>
+      </ul>
+    </div>
+    <div class="job">
+      <h3>Social Media &amp; Content Analyst</h3>
+      <div class="meta">Jovem Pan — São Paulo, Brazil | 2015 – 2019</div>
+      <ul>
+        <li>Developed native social strategies, blog posts, and landing page copy to scale enrollment on the Niu Cursos platform.</li>
+        <li>Executed community building and organic traffic frameworks to enhance digital brand equity.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="education">
+  <p class="kicker">Background</p>
+  <h2>Education &amp; Certifications</h2>
+  <div class="edu-grid">
+    <div class="edu-item"><span>Executive Education in Digital Business</span><span class="school">Harvard, 2020</span></div>
+    <div class="edu-item"><span>Executive Course in Marketing Analytics</span><span class="school">University of Virginia, 2018</span></div>
+    <div class="edu-item"><span>MBA in Digital Business</span><span class="school">University of São Paulo (USP), 2021</span></div>
+    <div class="edu-item"><span>MBA in Marketing</span><span class="school">University of São Paulo (USP), 2019</span></div>
+    <div class="edu-item"><span>Certification in Social Media Management</span><span class="school">Meta, 2021</span></div>
+    <div class="edu-item"><span>Certification in Neuromarketing</span><span class="school">Copenhagen Business School, 2021</span></div>
+    <div class="edu-item"><span>Certification in Consumer Behavior</span><span class="school">IE Business School, 2018</span></div>
+    <div class="edu-item"><span>Google SEO Fundamentals Certification</span><span class="school">Google, 2019</span></div>
+    <div class="edu-item"><span>Bachelor's Degree in Marketing</span><span class="school">Estácio de Sá, 2017</span></div>
+  </div>
+</section>
+
+<footer id="contact">
+  <p class="kicker">Get In Touch</p>
+  <h2>Let's Work Together</h2>
+  <p class="lead">Open to full-time roles, contract, and remote engagements.</p>
+  <p class="contact-links">
+    <a href="mailto:sabrinapaes22@gmail.com">sabrinapaes22@gmail.com</a> | <a href="#" target="_blank">LinkedIn</a>
+  </p>
+  <p class="copy">© 2026 Sabrina Paes. All rights reserved.</p>
+</footer>
+
+<script async src="//www.instagram.com/embed.js"></script>
+</body>
+</html>
